@@ -51,7 +51,17 @@ I'm Yosra Ben Ali, a Cloud Computing Engineering Student & DevOps Engineer from 
 
 ## 📌 Pinned Projects
 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=yosrabnali&repo=cicd-pipeline-project&theme=react)](https://github.com/yosrabnali/cicd-pipeline-project)
+<p align="center">
+<a href="https://github.com/yosrabnali/devops-platform-complete"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yosrabnali&repo=devops-platform-complete&theme=react" /></a>
+<a href="https://github.com/yosrabnali/iac-docker-provisioning"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yosrabnali&repo=iac-docker-provisioning&theme=react" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/yosrabnali/aiops-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yosrabnali&repo=aiops-platform&theme=react" /></a>
+<a href="https://github.com/yosrabnali/microservices-ecommerce"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yosrabnali&repo=microservices-ecommerce&theme=react" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/yosrabnali/cicd-pipeline-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yosrabnali&repo=cicd-pipeline-project&theme=react" /></a>
+</p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
